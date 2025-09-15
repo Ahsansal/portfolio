@@ -29,7 +29,7 @@ export function HeroSection() {
             transition={{ delay: 0.4, duration: 0.8 }}
             className="text-xl md:text-2xl text-blue-400 font-medium mb-6"
           >
-            Frontend Developer
+            Full Stack Developer
           </motion.div>
 
           <motion.p
@@ -38,8 +38,9 @@ export function HeroSection() {
             transition={{ delay: 0.6, duration: 0.8 }}
             className="text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed text-pretty"
           >
-            Passionate about building scalable, responsive, and user-friendly applications with React, Next.js, and
-            modern frontend technologies.
+            Full Stack Developer with hands-on experience in building scalable, responsive, and user-friendly web
+            applications. Skilled in Next.js, React, TypeScript, Tailwind, Supabase, Convex, PostgreSQL, and backend
+            technologies. Passionate about writing clean, maintainable code and delivering production-ready features.
           </motion.p>
         </motion.div>
 

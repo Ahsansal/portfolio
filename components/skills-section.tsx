@@ -11,15 +11,39 @@ export function SkillsSection() {
   const skillCategories = [
     {
       title: "Frontend Technologies",
-      skills: ["HTML", "CSS", "JavaScript", "React.js", "Next.js", "Tailwind CSS"],
+      skills: [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "React.js",
+        "Next.js",
+        "Tailwind CSS",
+        "Zustand",
+        "Zod",
+        "TanStack Query",
+      ],
     },
     {
       title: "Backend & Database",
-      skills: ["Supabase", "REST APIs", "Firebase"],
+      skills: [
+        "Node.js",
+        "Express",
+        "Supabase",
+        "Convex",
+        "PostgreSQL",
+        "MongoDB",
+        "REST APIs",
+        "Firebase",
+      ],
     },
     {
-      title: "Tools & Libraries",
-      skills: ["GitHub", "Material UI", "Material Tailwind", "Zustand", "Zod", "TanStack Query"],
+      title: "Tools & Workflow",
+      skills: ["Git", "GitHub", "Agile/Scrum", "ESLint", "Jest"],
+    },
+    {
+      title: "Other",
+      skills: ["Clean Code", "API Integration", "Scalable Full-Stack Development"],
     },
     {
       title: "Languages",
@@ -36,7 +60,9 @@ export function SkillsSection() {
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
           transition={{ duration: 0.8 }}
         >
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-12 text-center">Skills & Technologies</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-12 text-center">
+            Skills & Technologies
+          </h2>
 
           <div className="grid md:grid-cols-2 gap-8">
             {skillCategories.map((category, index) => (

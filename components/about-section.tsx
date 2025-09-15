@@ -27,14 +27,15 @@ export function AboutSection() {
             >
               <div className="bg-slate-800 rounded-2xl p-8 shadow-lg border border-slate-700">
                 <p className="text-slate-300 leading-relaxed mb-6">
-                  Frontend Developer with practical experience in building scalable, responsive, and user-friendly
-                  applications. Skilled in React, TypeScript, Tailwind, and modern frontend tooling with strong
-                  understanding of frontend–backend integration and databases.
+                  Full Stack Developer with hands-on experience building scalable, responsive, and user-friendly web
+                  applications. Skilled in Next.js, React, TypeScript, Tailwind, Supabase, Convex, and PostgreSQL, with
+                  strong expertise in frontend–backend integration and database management.
                 </p>
 
                 <p className="text-slate-300 leading-relaxed">
-                  Passionate about clean, maintainable code, collaboration, and continuous learning. I enjoy creating
-                  exceptional user experiences and staying up-to-date with the latest technologies and best practices.
+                  Passionate about writing clean, maintainable code and delivering production-ready features. I enjoy
+                  collaborating in Agile teams, building impactful SaaS products, and staying up-to-date with modern
+                  tools and best practices.
                 </p>
               </div>
             </motion.div>
@@ -49,7 +50,7 @@ export function AboutSection() {
                 <h3 className="text-xl font-semibold mb-4">Education</h3>
                 <div>
                   <p className="font-medium">Bachelor's in Computer Science</p>
-                  <p className="text-blue-100">PMAS Arid Agriculture University</p>
+                  <p className="text-blue-100">PMAS Arid Agriculture University, Rawalpindi</p>
                   <p className="text-blue-200 text-sm">2020 – 2024</p>
                 </div>
               </div>
@@ -59,7 +60,7 @@ export function AboutSection() {
                 <div className="space-y-2 text-slate-300">
                   <p>📧 ahsansaleem773@gmail.com</p>
                   <p>📱 03415222535</p>
-                  <p>📍 Gulshan Colony, Wah Cantt</p>
+                  <p>📍 Islamabad, Pakistan</p>
                 </div>
               </div>
             </motion.div>

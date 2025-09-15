@@ -3,8 +3,6 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { ExternalLink, Github } from "lucide-react";
-import { Button } from "@/components/ui/button";
 
 export function ProjectsSection() {
   const ref = useRef(null);
@@ -15,31 +13,56 @@ export function ProjectsSection() {
       title: "Learning Management System",
       company: "Engima Software Solutions",
       description:
-        "Developed interactive course management modules with real-time data integration using Supabase. Focused on scalability, accessibility, and data security.",
-      technologies: ["Next.js", "Supabase", "JavaScript", "REST APIs"],
+        "Developed interactive course modules with Next.js, React, TypeScript, Tailwind, Supabase, Convex, and PostgreSQL. Built backend APIs for authentication, course delivery, and assessments, with role-based access control for secure, scalable operations.",
+      technologies: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind",
+        "Supabase",
+        "Convex",
+        "PostgreSQL",
+      ],
       image: "/lms-dashboard.png",
     },
     {
       title: "Recruitment Portal",
       company: "Whetstones Technologies",
       description:
-        "Developed a dynamic recruitment system for job postings & interviews with real-time updates and responsive UI design.",
-      technologies: ["React.js", "Next.js", "REST APIs", "Git"],
+        "Developed a dynamic recruitment system for job postings & interviews. Integrated APIs for real-time updates, designed optimized database schemas with PostgreSQL/Supabase, and ensured a responsive, scalable UI.",
+      technologies: [
+        "React.js",
+        "Next.js",
+        "Node.js",
+        "Express",
+        "PostgreSQL",
+        "Supabase",
+        "REST APIs",
+        "Git",
+      ],
       image: "/recruitment-portal-interface.jpg",
     },
     {
       title: "Eblal - Digital Prescriptions",
       company: "Whetstones Technologies",
       description:
-        "Built a platform for doctors to create and manage digital prescriptions with real-time medical data integration.",
-      technologies: ["React.js", "Next.js", "JavaScript"],
+        "Built a platform for doctors to create and manage digital prescriptions. Worked with APIs for real-time medical data synchronization and designed MongoDB schemas for patient and prescription records.",
+      technologies: [
+        "React.js",
+        "Next.js",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "REST APIs",
+        "Git",
+      ],
       image: "/medical-prescription-app-interface.jpg",
     },
     {
       title: "Mobile Freelancing Platform",
       company: "Final Year Project",
       description:
-        "Developed an Android-based freelancing platform connecting clients and freelancers with real-time messaging and job management.",
+        "Developed an Android-based freelancing platform connecting clients & freelancers. Designed intuitive UIs in XML, implemented core logic in Java, and integrated Firebase (Realtime DB, Authentication, Storage) for user and project management.",
       technologies: ["Java", "XML", "Firebase", "Android Studio"],
       image: "/mobile-freelancing-app-interface.jpg",
     },
@@ -93,7 +116,7 @@ export function ProjectsSection() {
                     {project.description}
                   </p>
 
-                  <div className="flex flex-wrap gap-2 mb-4">
+                  <div className="flex flex-wrap gap-2 mb-2">
                     {project.technologies.map((tech, i) => (
                       <span
                         key={i}
